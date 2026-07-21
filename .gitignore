@@ -1,0 +1,76 @@
+# Node / Vite
+node_modules/
+dist/
+dist-ssr/
+*.local
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Local dictionary source and generated database
+data/
+public/assets/databases/
+android/app/src/main/assets/public/
+android/app/src/main/assets/databases/
+
+# Android generated files and local SDK paths
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+*.jks
+*.keystore
+*.pem
+*.key
+*.p12
+*.pfx
+google-services.json
+android/keystore.properties
+android/signing.properties
+
+# Release and temporary artifacts
+*.apk
+*.aab
+*.apks
+*.idsig
+release/
+tmp/
+test-artifacts/
+
+# Local design/browser test work
+design/
+src/assets/hero.png
+src/assets/react.svg
+src/assets/vite.svg
+src/assets/forest.jpg
+src/assets/books.jpg
+.agents/
+.codex/
+/.android*
+/*.png
+/*.jpg
+/*.jpeg
+
+# Editors and operating systems
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Python
+__pycache__/
+*.pyc

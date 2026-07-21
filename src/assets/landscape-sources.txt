@@ -1,0 +1,5 @@
+Landscape cover sources (downloaded from Unsplash CDN):
+https://images.unsplash.com/photo-1470770841072-f978cf4d019e
+https://images.unsplash.com/photo-1500534623283-312aade485b7
+https://images.unsplash.com/photo-1464822759023-fed622ff2c3b
+https://images.unsplash.com/photo-1506744038136-46273834b3fb

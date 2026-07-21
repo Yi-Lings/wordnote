@@ -1,0 +1,50 @@
+{
+  "name": "wordnote",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "preview": "vite preview",
+    "dictionary:sync": "node scripts/copy-dictionary-db.mjs",
+    "android:sync": "npm run build && cap sync android && npm run dictionary:sync",
+    "android:open": "cap open android",
+    "android:run": "npm run android:sync && cap run android --no-sync"
+  },
+  "dependencies": {
+    "@capacitor-community/sqlite": "^8.1.0",
+    "@capacitor/android": "^8.4.2",
+    "@capacitor/app": "^8.0.1",
+    "@capacitor/core": "^8.4.2",
+    "@capacitor/filesystem": "^8.1.2",
+    "@capacitor/share": "^8.0.1",
+    "lucide-react": "^1.25.0",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.4.2",
+    "@types/node": "^24.13.2",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.3",
+    "oxlint": "^1.71.0",
+    "typescript": "~6.0.2",
+    "vite": "^8.1.1"
+  },
+  "description": "词笺：本地优先的 Android 英语阅读、查词、笔记与生词本应用",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Yi-Lings/wordnote.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Yi-Lings/wordnote/issues"
+  },
+  "homepage": "https://github.com/Yi-Lings/wordnote#readme",
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}
